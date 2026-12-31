@@ -28,7 +28,7 @@ const nandvora = {
   coreTeam: {
     founder: "Om",
     management: ["Meharaj", "Bishwajeet"],
-    teamLeaders: ["Anirudha", "Amogh, "Soham"],
+    teamLeaders: ["Anirudha", "Amogh", "Soham"],
     worker: ["Anuj"],
   },
   focus: [
